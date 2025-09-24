@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InstaGrabber — Instagram Media Downloader</title>
+
+  <!-- link to external css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">IG</div>
+      <div>
+        <h1>InstaGrabber</h1>
+        <p class="lead">Instagram video / photo / reel / story / highlight downloader</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <div class="input">
+          <input id="urlInput" type="url" placeholder="Instagram URL দিন — যেমন: https://www.instagram.com/p/ABC..." />
+          <select id="typeSelect">
+            <option value="auto">Auto-detect</option>
+            <option value="post">Post (photo / carousel / video)</option>
+            <option value="reel">Reel</option>
+            <option value="story">Story / Highlight</option>
+          </select>
+          <button id="fetchBtn">Find</button>
+        </div>
+      </div>
+
+      <div class="hint">সতর্কতা: এই ফ্রন্টএন্ডটি একটি ব্যাকএন্ড সার্ভিসকে কল করে। ব্যবহার করুন শুধুমাত্র পাবলিক বা আপনার নিজস্ব কনটেন্ট ডাউনলোড করতে।</div>
+
+      <div id="status" class="hint" style="margin-top:12px"></div>
+
+      <div id="results" class="results"></div>
+
+      <footer>
+        <div>Server endpoint: <code>/api/fetch</code> and <code>/api/proxy?url=...</code>.</div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- link to external js (keep at bottom) -->
+  <script src="script.js"></script>
+</body>
+</html>
